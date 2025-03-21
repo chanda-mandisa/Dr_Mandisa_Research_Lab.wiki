@@ -4,10 +4,10 @@ Welcome to the Open-Source Research Tools section!
 This is a curated collection of free and open-source software designed to support computational research across multiple domains, including programming, data analysis, machine learning, scientific computing, visualization, security, and collaboration.
 
 ### Programming & Scripting
-Python – General-purpose language, ideal for computational research. [python.org](https://www.python.org/)
-R – Best for statistical computing and data visualization. [r-project.org](https://www.r-project.org/)
-Julia – High-performance numerical computing. [julialang.org](https://julialang.org/)
-Bash – Unix/Linux scripting for automation and data processing.
+* Python – General-purpose language, ideal for computational research. [python.org](https://www.python.org/)
+* R – Best for statistical computing and data visualization. [r-project.org](https://www.r-project.org/)
+* Julia – High-performance numerical computing. [julialang.org](https://julialang.org/)
+* Bash – Unix/Linux scripting for automation and data processing.
 
 ### Jupyter Notebooks & Interactive Computing
 Jupyter Notebook – Interactive computing for research and analysis. [jupyter.org](https://jupyter.org/)
