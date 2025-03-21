@@ -1,5 +1,3 @@
-### Open-Source Research Tools
-
 Welcome to the Open-Source Research Tools section!
 This is a curated collection of free and open-source software designed to support computational research across multiple domains, including programming, data analysis, machine learning, scientific computing, visualization, security, and collaboration.
 
