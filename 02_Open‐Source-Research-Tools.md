@@ -21,6 +21,16 @@ This is a curated collection of free and open-source software designed to suppor
 * Seaborn – Statistical data visualization library based on Matplotlib. [seaborn.pydata.org](seaborn.pydata.org)
 * Plotly – Interactive visualization library. [plotly.com](https://plotly.com/)
 
+### Modeling & Simulation Tools
+
+* Blender – Open-source 3D modeling, animation, and rendering software. [blender.org](https://www.blender.org/)
+* FreeCAD – Parametric 3D CAD modeler ideal for engineering and design. [freecad.org](https://www.freecad.org/)
+* OpenSCAD – Script-based CAD modeling for engineers and programmers. [openscad.org](https://openscad.org/)
+* Gmsh – 3D finite element mesh generator with built-in pre/post-processing. [gmsh.info](https://gmsh.info/)
+* Salome – Open-source software for pre-processing and meshing for numerical simulations. [salome-platform.org](https://www.salome-platform.org/)
+* ParaView – Data visualization and post-processing for large-scale simulations. [paraview.org](https://www.paraview.org/)
+* MeshLab – Processing and editing of 3D triangular meshes. [meshlab.net](https://www.meshlab.net/)
+
 ### Machine Learning & AI
 * TensorFlow – Open-source machine learning framework. [tensorflow.org](https://www.tensorflow.org/)
 * PyTorch – Deep learning and AI research framework. [pytorch.org](https://pytorch.org/)
