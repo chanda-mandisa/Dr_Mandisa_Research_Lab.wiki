@@ -1,6 +1,6 @@
-## Open-Source Research Tools (List of Free Tools & Software)
-
 ## Research Projects
+
+## Open-Source Research Tools (List of Free Tools & Software)
 
 ## Getting Started with Computational Research
 
