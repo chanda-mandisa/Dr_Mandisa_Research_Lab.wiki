@@ -1,16 +1,16 @@
-# Open-Source Research Tools (List of Free Tools & Software)
+## Open-Source Research Tools (List of Free Tools & Software)
 
-# Research Projects
+## Research Projects
 
-# Getting Started with Computational Research
+## Getting Started with Computational Research
 
-# How to Contribute / Collaborate
+## How to Contribute / Collaborate
 
-# Security & Best Practices
+## Security & Best Practices
 
-# Publications
+## Publications
 
-# References
+## References
 
 
 
